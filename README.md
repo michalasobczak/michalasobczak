@@ -16,6 +16,12 @@ Rondo doesn't necessarily replace Scrum or Kanban (though it certainly can) — 
 
 ## Projects
 
+### Ongoing
+
+| Project | What it is | Tags |
+| --- | --- | --- |
+| [**nomystria**](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | Polish statutes in Lean 4, every cross-reference checked | <img alt="Lean" src="https://img.shields.io/badge/Lean-0b3d91?style=flat-square"> <img alt="Polish law" src="https://img.shields.io/badge/Polish%20law-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
+
 ### Delivered
 
 | Project | What it is | Tags |
@@ -25,17 +31,12 @@ Rondo doesn't necessarily replace Scrum or Kanban (though it certainly can) — 
 | [**cutandtrack**](https://github.com/michalasobczak/cutandtrack) | Local AI video editor for the Mac | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="video" src="https://img.shields.io/badge/video-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
 | [**mac-symphony**](https://github.com/michalasobczak/mac-symphony) | A Mac plays Ode to Joy through coil whine | <img alt="C" src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
 
-### Ongoing
-
-| Project | What it is | Tags |
-| --- | --- | --- |
-| [**nomystria**](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | Polish statutes in Lean 4, every cross-reference checked | <img alt="Lean" src="https://img.shields.io/badge/Lean-0b3d91?style=flat-square"> <img alt="Polish law" src="https://img.shields.io/badge/Polish%20law-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
-
 ### On hold
 
 | Project | What it is | Tags |
 | --- | --- | --- |
 | [**agentaro**](https://github.com/michalasobczak/agentaro) | Local web UI for AI coding CLIs | <img alt="Ruby" src="https://img.shields.io/badge/Ruby-701516?style=flat-square&logo=ruby&logoColor=white"> <img alt="AI agents" src="https://img.shields.io/badge/AI%20agents-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
+| [**archimedev-cke**](https://github.com/michalasobczak/archimedev-cke) | Engine that distills models of reasoning and decision-making | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="cognitive science" src="https://img.shields.io/badge/cognitive%20science-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
 
 ### Earlier work
 
