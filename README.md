@@ -23,8 +23,6 @@ It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge
 | [**publications**](https://github.com/michalasobczak/publications) | 📦&nbsp;2005&#8209;2019 | Code from my books on OpenCL, HPC, Ruby and QA | <img alt="C" src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white"> <img alt="books" src="https://img.shields.io/badge/books-30363d?style=flat-square"> <img alt="handwritten · no AI" src="https://img.shields.io/badge/handwritten%20%C2%B7%20no%20AI-2ea44f?style=flat-square"> |
 | [**experiments-lab**](https://github.com/michalasobczak/experiments-lab) | 📦&nbsp;2005&#8209;2019 | Retro code: C64, x86 boot, 3D engine, ESP8266 | <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=javascript&logoColor=black"> <img alt="retro" src="https://img.shields.io/badge/retro-30363d?style=flat-square"> <img alt="handwritten · no AI" src="https://img.shields.io/badge/handwritten%20%C2%B7%20no%20AI-2ea44f?style=flat-square"> |
 
-All projects except the 📦 ones are built with <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a>.
-
 ## Also
 
 Books on software quality, Ruby and microservices (Helion) and on OpenCL HPC on CPUs and GPUs (Ridero). 200+ hands-on articles since 2020 at [michalasobczak.pl](https://michalasobczak.pl) on self-hosting, virtualization, networking, GPU computing and local AI — all tested on real hardware. After hours: Commodore 64, x86 boot sectors, ESP8266, a mini CNC from old CD-ROM drives. Studied computer programming and economics at SGH Warsaw School of Economics.
