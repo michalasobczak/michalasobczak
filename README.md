@@ -37,7 +37,7 @@ Rondo doesn't necessarily replace Scrum or Kanban (though it certainly can) — 
 | [**mac-symphony**](https://github.com/michalasobczak/mac-symphony) | A Mac plays Ode to Joy through coil whine | <img alt="C" src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
 | [**archimedev-cke**](https://github.com/michalasobczak/archimedev-cke) | Engine that distills models of reasoning and decision-making | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="cognitive science" src="https://img.shields.io/badge/cognitive%20science-30363d?style=flat-square"> <a href="https://workwithrondo.com"><img alt="Rondo + CDD" src="https://img.shields.io/badge/Rondo%20%2B%20CDD-8250df?style=flat-square"></a> |
 
-### Earlier work
+### Earlier work (2005–2018)
 
 | Project | What it is | Tags |
 | --- | --- | --- |
