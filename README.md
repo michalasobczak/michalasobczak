@@ -6,10 +6,7 @@ In IT since 2005: software architecture, infrastructure, DevOps. Now focused on 
 
 **[Rondo](https://workwithrondo.com)** is my open team methodology for building software with AI. AI writes much of the code, yet delivery isn't faster — code was never the bottleneck; knowing *what* to build is. Without context, AI just guesses faster.
 
-- **Specification sessions:** business, functional and technical people agree on a change's goal, scope and rules, and write them down.
-- **Four rotating roles:** owner, functional context expert, technical expert, CDD operator — joining sessions as needed, not fixed teams.
-- **Phase shift:** while one session prepares the next area, CDD operators implement closed specs with AI assistants.
-- **Context-Driven Development (CDD)** keeps four artifacts: `specs/` (intent), `CHANGELOG` (what was built), tests (proof), `README` (current state). Every spec has the same nine sections, TL;DR to control gates and expected outcome — so another AI could rebuild the software from them alone.
+Work centres on **specification sessions**, where people with business, functional and technical knowledge agree on a change's goal, scope and rules and write them down. Four roles — owner, functional context expert, technical expert and CDD operator — rotate between sessions as needed instead of sitting in fixed teams, and while one session prepares the next area, CDD operators implement the closed specs with AI assistants: the **phase shift**. **Context-Driven Development (CDD)** keeps four lasting artifacts — `specs/` (intent), `CHANGELOG` (what was built), tests (proof) and `README` (current state) — with every spec in the same nine sections, from TL;DR to control gates and expected outcome, so another AI could rebuild the software from them alone.
 
 It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge flows and how teams form. Start with the [path for leaders](https://workwithrondo.com/#leaders) or the [cookbook for practitioners](https://workwithrondo.com/#practitioners).
 
