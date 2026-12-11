@@ -18,14 +18,14 @@ It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge
 | --- | --- | --- |
 | [**nomystria**](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | Polish statutes in Lean 4, every cross-reference checked | <img alt="Lean" src="https://img.shields.io/badge/Lean-0b3d91?style=flat-square"> <img alt="Polish law" src="https://img.shields.io/badge/Polish%20law-30363d?style=flat-square"> |
 
-### Delivered
+### Properly delivered
 
 | Project | What it is | Tags |
 | --- | --- | --- |
 | [**cutandtrack**](https://github.com/michalasobczak/cutandtrack) | Local AI video editor for the Mac | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="video" src="https://img.shields.io/badge/video-30363d?style=flat-square"> |
 | [**xordock**](https://github.com/michalasobczak/xordock) | XOR file split: one share on the Mac, one on a card | <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"> <img alt="cryptography" src="https://img.shields.io/badge/cryptography-30363d?style=flat-square"> |
 
-### Experiments
+### Experiments with conclusion
 
 | Project | What it is | Tags |
 | --- | --- | --- |
