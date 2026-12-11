@@ -26,7 +26,7 @@ It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge
 | [**cutandtrack**](https://github.com/michalasobczak/cutandtrack) | Local AI video editor for the Mac | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="video" src="https://img.shields.io/badge/video-30363d?style=flat-square"> |
 | [**xordock**](https://github.com/michalasobczak/xordock) | XOR file split: one share on the Mac, one on a card | <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"> <img alt="cryptography" src="https://img.shields.io/badge/cryptography-30363d?style=flat-square"> |
 
-### Experiments with conclusion
+### Halo projects
 
 | Project | What it is | Tags |
 | --- | --- | --- |
