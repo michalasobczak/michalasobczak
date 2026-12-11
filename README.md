@@ -30,8 +30,13 @@ It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge
 
 | Project | What it is | Tags |
 | --- | --- | --- |
-| [**cerbeto**](https://github.com/michalasobczak/cerbeto) | Tiny neural network that grows from random weights | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-30363d?style=flat-square"> |
 | [**mac&#8209;symphony**](https://github.com/michalasobczak/mac-symphony) | A Mac plays Ode to Joy through coil whine | <img alt="C" src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-30363d?style=flat-square"> |
+
+### Experiments with conclusion
+
+| Project | What it is | Tags |
+| --- | --- | --- |
+| [**cerbeto**](https://github.com/michalasobczak/cerbeto) | Tiny neural network that grows from random weights | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-30363d?style=flat-square"> |
 
 ### Earlier work (2005–2019)
 
