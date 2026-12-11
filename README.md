@@ -17,6 +17,7 @@ It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge
 | Project | What it is | Tags |
 | --- | --- | --- |
 | [**nomystria**](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | Polish statutes in Lean 4, every cross-reference checked | <img alt="Lean" src="https://img.shields.io/badge/Lean-0b3d91?style=flat-square"> <img alt="Polish law" src="https://img.shields.io/badge/Polish%20law-30363d?style=flat-square"> |
+| [**archimedev&#8209;cke**](https://github.com/michalasobczak/archimedev-cke) | Engine that distills models of reasoning and decision-making | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="cognitive science" src="https://img.shields.io/badge/cognitive%20science-30363d?style=flat-square"> |
 
 ### Properly delivered
 
@@ -31,7 +32,6 @@ It can sit alongside Scrum or Kanban (or replace them): it changes how knowledge
 | --- | --- | --- |
 | [**cerbeto**](https://github.com/michalasobczak/cerbeto) | Tiny neural network that grows from random weights | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-30363d?style=flat-square"> |
 | [**mac&#8209;symphony**](https://github.com/michalasobczak/mac-symphony) | A Mac plays Ode to Joy through coil whine | <img alt="C" src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white"> <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-30363d?style=flat-square"> |
-| [**archimedev&#8209;cke**](https://github.com/michalasobczak/archimedev-cke) | Engine that distills models of reasoning and decision-making | <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white"> <img alt="cognitive science" src="https://img.shields.io/badge/cognitive%20science-30363d?style=flat-square"> |
 
 ### Earlier work (2005–2019)
 
